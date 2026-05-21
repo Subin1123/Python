@@ -1,0 +1,7 @@
+ÁÁ¾Æ
+±×·³
+¾Æ¾ß
+¾î¤Å
+ÀÌ
+ã…‡ã…‡ã…‡
+C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe c:/Users/Admin/MBCA/Python/Projects/ex07_function2.py

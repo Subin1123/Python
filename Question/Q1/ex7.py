@@ -1,0 +1,10 @@
+#7
+print("{} * {} = {}".format(5,1,5*1))
+print("{} * {} = {}".format(5,2,5*2))
+print("{} * {} = {}".format(5,3,5*3))
+print("{} * {} = {}".format(5,4,5*4))
+print("{} * {} = {}".format(5,5,5*5))
+print("{} * {} = {}".format(5,6,5*6))
+print("{} * {} = {}".format(5,7,5*7))
+print("{} * {} = {}".format(5,8,5*8))
+print("{} * {} = {}".format(5,9,5*9))
